@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0b0a12" />
+    <meta name="description" content="Nuestra Chispa · Hasta ser viejitos — un regalito interactivo." />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23140d24'/%3E%3Ccircle cx='32' cy='32' r='12' fill='%23ffd27a'/%3E%3Cpath d='M32 8v12M32 44v12M8 32h12M44 32h12' stroke='%23ffd27a' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E"
+    />
+    <title>Nuestra Chispa · Hasta ser viejitos</title>
+    <script type="module" crossorigin src="./assets/index-D07leoE5.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BNGw9D-z.css">
+  </head>
+  <body>
+    <canvas id="game" aria-label="Nuestra Chispa"></canvas>
+
+    <div id="title-screen" class="overlay title-screen">
+      <div class="title-card">
+        <p class="eyebrow">Un regalito para María</p>
+        <h1>Nuestra <span>Chispa</span></h1>
+        <p class="tagline">Hasta ser viejitos</p>
+        <button id="btn-start" class="btn-primary" type="button">Comenzar</button>
+        <p class="hint">
+          Con sonido · Tocá ◀ ▶ (mantené apretado) para caminar · Tocá la pantalla para interactuar
+        </p>
+      </div>
+    </div>
+
+    <div
+      id="letter-overlay"
+      class="overlay letter-overlay hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Carta de Navidad"
+    >
+      <div class="letter-card" id="letter-card">
+        <p class="letter-eyebrow" id="letter-eyebrow"></p>
+        <h2 id="letter-title"></h2>
+        <div id="letter-body" class="letter-body"></div>
+        <p id="letter-sign" class="letter-sign"></p>
+        <div id="photo-album" class="photo-album"></div>
+        <button id="btn-replay" class="btn-primary" type="button">Volver a jugar</button>
+      </div>
+    </div>
+
+    <div
+      id="photo-lightbox"
+      class="overlay photo-lightbox hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Foto ampliada"
+    >
+      <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Cerrar">✕</button>
+      <figure class="lightbox-figure">
+        <img id="lightbox-img" alt="" />
+        <figcaption id="lightbox-caption"></figcaption>
+      </figure>
+    </div>
+
+    <div id="debug-panel" class="debug-panel hidden" aria-label="Selector de capítulos">
+      <p class="debug-title">Capítulos <span>(Shift + D para ocultar)</span></p>
+      <div id="debug-list" class="debug-list"></div>
+    </div>
+
+    <div id="rotate-hint" class="rotate-hint">Girá el teléfono para verlo más grande ♥</div>
+
+  </body>
+</html>
